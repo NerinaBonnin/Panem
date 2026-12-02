@@ -1,0 +1,692 @@
+{
+  "metaEstadisticas": {
+    "edicionesRegistradas": 75,
+    "distritosEnProduccion": 12,
+    "vasallajesRealizados": 3,
+    "ultimaActualizacion": "75 A.T."
+  },
+  
+  "tributos": [
+    {
+      "id": "t-d12-katniss",
+      "nombre": "Katniss Everdeen",
+      "distrito": 12,
+      "edicion": 74,
+      "edad": 16,
+      "estado": "Vencedor",
+      "especialidad": "Tiro con arco / supervivencia en bosque",
+      "descripcion": "Voluntaria en lugar de su hermana menor. Reconocida por su puntería con el arco y su capacidad de improvisar recursos en entornos hostiles.",
+      "imagen": "/assets/img/tributos/Katniss.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 89,
+        "temperaturaF": 98.6,
+        "presion": "118/76"
+      }
+    },
+
+    {
+      "id": "t-d12-lucy",
+      "nombre": "Lucy Gray Baird",
+      "distrito": 12,
+      "edicion": 10,
+      "edad": 16,
+      "estado": "Vencedor",
+      "especialidad": "carisma y la música",
+      "descripcion": "Lucy Gray Baird fue la tributo femenina del Distrito 12 en la 10ª edicion de los Juegos del Hambre. Destacó por su carisma y habilidades musicales, lo que le permitió ganarse el favor del publico y sobrevivir en la arena.",
+      "imagen": "/assets/img/tributos/Lucy Gray Baird.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 84,
+        "temperaturaF": 97.3,
+        "presion": "115/76"
+      }
+    },
+
+    {
+      "id": "t-d4-mags",
+      "nombre": "Mags Flanagan",
+      "distrito": 4,
+      "edicion": 11,
+      "edad": 16,
+      "estado": "Vencedor",
+      "especialidad": "supervivencia marina y costera",
+      "descripcion": "Mags Flanagan fue la vencedora de los 11.º Juegos del Hambre, reconocida por su bondad, sabiduría y valentía, regresó a la arena en el Vasallaje de los Veinticinco, donde realizó uno de los sacrificios más conmovedores de la saga.",
+      "imagen": "/assets/img/tributos/mags.jpg",
+      "signosVitales": {
+        "ritmoCardiaco": 86,
+        "temperaturaF": 99.1,
+        "presion": "110/76"
+      }
+    },
+
+    {
+      "id": "t-d5-porter",
+      "nombre": "Porter Tripp",
+      "distrito": 5,
+      "edicion": 38,
+      "edad": 15,
+      "estado": "Vencedor",
+      "especialidad": "Ninguna en particular",
+      "descripcion": "Porter Millicent Tripp es una periodista del Capitolio conocida por cubrir la guerra contra los rebeldes. Tras la caída del régimen de Snow, continuó informando sobre los acontecimientos que marcaron el nacimiento de la nueva Panem.",
+      "imagen": "/assets/img/tributos/Porter_Tripp.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 80,
+        "temperaturaF": 91.8,
+        "presion": "120/76"
+      }
+    },
+
+    {
+      "id": "t-d2-Enobaria",
+      "nombre": "Enobaria",
+      "distrito": 2,
+      "edicion": 62,
+      "edad": 18,
+      "estado": "Vencedor",
+      "especialidad": "combate cuerpo a cuerpo",
+      "descripcion": "Enobaria fue la vencedora de los 62.º Juegos del Hambre, famosa por sus afilados dientes de oro, se ganó una reputación temible tras derrotar a un tributo usando únicamente su mordida. También participó en el Vasallaje de los Veinticinco y sobrevivió a la guerra contra el Capitolio.",
+      "imagen": "/assets/img/tributos/Enobaria.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 79,
+        "temperaturaF": 93.4,
+        "presion": "114/76"
+      }
+    },
+
+    {
+      "id": "t-d4-coral",
+      "nombre": "Coral",
+      "distrito": 4,
+      "edicion": 10,
+      "edad": 16,
+      "estado": "Caído",
+      "especialidad": "combate cuerpo a cuerpo y uso del tridente",
+      "descripcion": "Coral fue la tributo femenina del Distrito 4, destacó por ser una de las competidoras más fuertes y letales de la arena, acumulando varias bajas antes de llegar a la fase final de la competencia, donde fue derrotada por Lucy Gray Baird.",
+      "imagen": "/assets/img/tributos/Coral.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 83,
+        "temperaturaF": 98.8,
+        "presion": "111/76"
+      }
+    },
+    {
+      "id": "t-d2-cato",
+      "nombre": "Cato",
+      "distrito": 2,
+      "edicion": 74,
+      "edad": 18,
+      "estado": "Caído",
+      "especialidad": "Combate cuerpo a cuerpo / manejo de espada",
+      "descripcion": "Tributo profesional entrenado desde la infancia en el Centro de Adiestramiento del Distrito 2. Líder natural dentro de la alianza de profesionales.",
+      "imagen": "/assets/img/tributos/Cato.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 87,
+        "temperaturaF": 98.9,
+        "presion": "120/78"
+      }
+    },
+    {
+      "id": "t-d12-haymitch",
+      "nombre": "Haymitch Abernathy",
+      "distrito": 12,
+      "edicion": 50,
+      "edad": 16,
+      "estado": "Vencedor",
+      "especialidad": "Improvisación táctica / lectura de la arena",
+      "descripcion": "Vencedor del Segundo Vasallaje de los Veinticinco. Utilizó el campo de fuerza de la arena a su favor en un movimiento que el Capitolio consideró un acto de desafío.",
+      "imagen": "/assets/img/tributos/Haymitch Abernathy.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 91,
+        "temperaturaF": 98.4,
+        "presion": "124/80"
+      }
+    },
+
+    {
+      "id": "t-d4-mizzen",
+      "nombre": "Mizzen",
+      "distrito": 4,
+      "edicion": 10,
+      "edad": 13,
+      "estado": "Caído",
+      "especialidad": "Uso de redes y cuchillos",
+      "descripcion": "Mizzen fue el tributo masculino del Distrito 4 en los Décimos Juegos del Hambre. A pesar de su corta edad, destacó por su habilidad con el tridente y por formar parte de la alianza de los tributos más fuertes dentro de la arena.",
+      "imagen": "/assets/img/tributos/Mizzen.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 89,
+        "temperaturaF": 96.4,
+        "presion": "125/80"
+      }
+    },
+
+    {
+      "id": "t-d11-rue",
+      "nombre": "Rue",
+      "distrito": 11,
+      "edicion": 74,
+      "edad": 12,
+      "estado": "Caído",
+      "especialidad": "Sigilo / trepado de árboles / botánica aplicada",
+      "descripcion": "La tributo más joven de su edición. Su agilidad entre los árboles y su conocimiento de plantas del Distrito 11 la convirtieron en una aliada clave durante los primeros días de la arena.",
+      "imagen": "/assets/img/tributos/Rue.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 102,
+        "temperaturaF": 98.7,
+        "presion": "110/70"
+      }
+    },
+
+    {
+      "id": "t-d1-gloss",
+      "nombre": "Gloss",
+      "distrito": 1,
+      "edicion": 63,
+      "edad": 15,
+      "estado": "Vencedor",
+      "especialidad": "Manejo de dagas y el lanzamiento de cuchillos",
+      "descripcion": "Gloss fue el vencedor de los 63.º Juegos del Hambre y tributo del Distrito 1. Experto en el combate con cuchillos, regresó a la arena durante el Vasallaje de los Veinticinco junto a su hermana Cashmere, consolidándose como uno de los tributos profesionales más peligrosos.",
+      "imagen": "/assets/img/tributos/Gloss.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 101,
+        "temperaturaF": 98.2,
+        "presion": "115/70"
+      }
+    },
+
+    {
+      "id": "t-d1-marvel",
+      "nombre": "Marvel",
+      "distrito": 1,
+      "edicion": 74,
+      "edad": 17,
+      "estado": "Caído",
+      "especialidad": "Lanzamiento de lanzas",
+      "descripcion": "Marvel fue el tributo masculino del Distrito 1 en los 74.º Juegos del Hambre. Como tributo profesional, destacó por su habilidad con la lanza y por formar parte de la alianza más poderosa de la arena antes de ser derrotado por Katniss Everdeen.",
+      "imagen": "/assets/img/tributos/Marvel.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 99,
+        "temperaturaF": 91.0,
+        "presion": "121/70"
+      }
+    },
+
+    {
+      "id": "t-d1-Cashmere",
+      "nombre": "Cashmere",
+      "distrito": 1,
+      "edicion": 64,
+      "edad": 15,
+      "estado": "Vencedor",
+      "especialidad": "Lanzamiento y manejo de cuchillos",
+      "descripcion": "Cashmere fue la vencedora de los 64.º Juegos del Hambre y tributo del Distrito 1. Reconocida por su belleza y habilidad en combate, regresó a la arena durante el Vasallaje de los Veinticinco junto a su hermano Gloss, representando a los tributos profesionales más experimentados.",
+      "imagen": "/assets/img/tributos/Cashmere.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 96,
+        "temperaturaF": 95.9,
+        "presion": "119/70"
+      }
+    },
+
+    {
+      "id": "t-d1-Glimmer",
+      "nombre": "Glimmer",
+      "distrito": 1,
+      "edicion": 74,
+      "edad": 17,
+      "estado": "Caído",
+      "especialidad": "Uso del arco y las flechas",
+      "descripcion": "Glimmer fue la tributo femenina del Distrito 1 en los 74.º Juegos del Hambre. Como tributo profesional, destacó por su alianza con los Carreras y por usar un arco, aunque no dominaba el arma. Murió tras el ataque de un enjambre de rastrevíspulas en la arena.",
+      "imagen": "/assets/img/tributos/Glimmer.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 102,
+        "temperaturaF": 97.6,
+        "presion": "113/70"
+      }
+    },
+
+    {
+      "id": "t-d4-annie",
+      "nombre": "Annie Cresta",
+      "distrito": 4,
+      "edicion": 70,
+      "edad": 18,
+      "estado": "Vencedor",
+      "especialidad": "Natación",
+      "descripcion": "Annie Cresta fue la vencedora de los 70.º Juegos del Hambre por el Distrito 4. Sobrevivió gracias a una inundación en la arena y, tras los Juegos, quedó profundamente afectada por el trauma. Es conocida por su gran fortaleza emocional y por su historia de amor con Finnick Odair.",
+      "imagen": "/assets/img/tributos/Annie cresta.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 81,
+        "temperaturaF": 98.3,
+        "presion": "120/70"
+      }
+    },
+
+    {
+      "id": "t-d2-clove",
+      "nombre": "Clove",
+      "distrito": 2,
+      "edicion": 74,
+      "edad": 15,
+      "estado": "Caído",
+      "especialidad": "Lanzamiento de cuchillos",
+      "descripcion": "Clove fue la tributo femenina del Distrito 2 en los 74.º Juegos del Hambre. Considerada una de las competidoras más peligrosas, era experta en el lanzamiento de cuchillos y formó parte de la alianza de los tributos profesionales antes de ser derrotada por Thresh.",
+      "imagen": "/assets/img/tributos/Clove.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 100,
+        "temperaturaF": 95.0,
+        "presion": "109/70"
+      }
+    },
+
+    {
+      "id": "t-d7-johanna",
+      "nombre": "Johanna Mason",
+      "distrito": 7,
+      "edicion": 71,
+      "edad": 17,
+      "estado": "Vencedor",
+      "especialidad": "Manejo experto del hacha",
+      "descripcion": "Johanna Mason fue la vencedora de los 71.º Juegos del Hambre por el Distrito 7. Conocida por su carácter fuerte, sarcasmo y habilidad con el hacha, fingió ser una tributo débil para sorprender a sus rivales y más tarde se unió a la rebelión contra el Capitolio.",
+      "imagen": "/assets/img/tributos/Johanna Mason.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 97,
+        "temperaturaF": 93.9,
+        "presion": "100/70"
+      }
+    },
+
+    {
+      "id": "t-d11-tresh",
+      "nombre": "Thresh",
+      "distrito": 11,
+      "edicion": 74,
+      "edad": 18,
+      "estado": "Caído",
+      "especialidad": "Fuerza física y habilidades agricolas",
+      "descripcion": "Thresh fue el tributo masculino del Distrito 11 en los 74.º Juegos del Hambre. Destacó por su enorme fuerza física, su independencia y su sentido de la justicia. Fue uno de los últimos sobrevivientes de la arena y perdonó la vida de Katniss Everdeen en agradecimiento por haber honrado a Rue.",
+      "imagen": "/assets/img/tributos/Thresh.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 103,
+        "temperaturaF": 100.1,
+        "presion": "127/70"
+      }
+    },
+
+    {
+      "id": "t-d12-peeta",
+      "nombre": "Peeta Mellark",
+      "distrito": 12,
+      "edicion": 74,
+      "edad": 16,
+      "estado": "Vencedor",
+      "especialidad": "Fuerza física y camuflaje artístico",
+      "descripcion": "Peeta Mellark fue el tributo masculino del Distrito 12 en los 74.º Juegos del Hambre y uno de sus vencedores. Conocido por su bondad, carisma y talento para la pintura y la repostería, se convirtió en un símbolo de esperanza y resistencia junto a Katniss Everdeen durante la rebelión contra el Capitolio.",
+      "imagen": "/assets/img/tributos/peeta mellark.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 98,
+        "temperaturaF": 79.9,
+        "presion": "120/70"
+      }
+    },
+
+    {
+      "id": "t-d5-comadreja",
+      "nombre": "La comadreja",
+      "distrito": 5,
+      "edicion": 74,
+      "edad": 14,
+      "estado": "Caído",
+      "especialidad": "Inteligencia extrema, astucia y sigilo",
+      "descripcion": "Foxface, conocida como la Comadreja, fue la tributo femenina del Distrito 5 en los 74.º Juegos del Hambre. Destacó por su inteligencia, astucia y habilidad para sobrevivir evitando los enfrentamientos directos. Murió tras consumir unas bayas venenosas que había tomado del suministro de Peeta Mellark.",
+      "imagen": "/assets/img/tributos/Comadreja.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 95,
+        "temperaturaF": 85.0,
+        "presion": "119/70"
+      }
+    },
+
+    {
+      "id": "t-d3-beetee",
+      "nombre": "Beetee Latier",
+      "distrito": 3,
+      "edicion": 34,
+      "edad": 16,
+      "estado": "Vencedor",
+      "especialidad": "La electrónica, la tecnología y el cableado",
+      "descripcion": "Beetee Latier fue el vencedor de los 34.º Juegos del Hambre por el Distrito 3. Reconocido por su extraordinaria inteligencia y conocimientos en tecnología, utilizó su ingenio para sobrevivir y más tarde desempeñó un papel clave en la rebelión contra el Capitolio.",
+      "imagen": "/assets/img/tributos/beetee latier.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 91,
+        "temperaturaF": 100.5,
+        "presion": "123/70"
+      }
+    },
+
+    {
+      "id": "t-d12-maysilee",
+      "nombre": "Maysilee Donner",
+      "distrito": 12,
+      "edicion": 50,
+      "edad": 16,
+      "estado": "Caído",
+      "especialidad": "Uso de cerbatana con dardos venenosos",
+      "descripcion": "Maysilee Donner fue la tributo femenina del Distrito 12 en el Segundo Vasallaje de los Veinticinco (50.º Juegos del Hambre). Conocida por su valentía y determinación, formó una breve alianza con Haymitch Abernathy antes de morir cerca del final de la competencia.",
+      "imagen": "/assets/img/tributos/Maysilee Donner.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 90,
+        "temperaturaF": 92.7,
+        "presion": "127/70"
+      }
+    },
+
+    {
+      "id": "t-d3-wiress",
+      "nombre": "Wiress",
+      "distrito": 3,
+      "edicion": 49,
+      "edad": 17,
+      "estado": "Vencedor",
+      "especialidad": "Tecnología, la electrónica y la ingeniería",
+      "descripcion": "Wiress fue la vencedora de los 49.º Juegos del Hambre por el Distrito 3. Brillante e intuitiva, descubrió que la arena del Vasallaje de los Veinticinco funcionaba como un reloj, una revelación crucial para la supervivencia de sus aliados durante la competencia.",
+      "imagen": "/assets/img/tributos/Wiress.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 86,
+        "temperaturaF": 91.3,
+        "presion": "124/70"
+      }
+    },
+
+    {
+      "id": "t-d2-brutus",
+      "nombre": "Brutus",
+      "distrito": 2,
+      "edicion": "No especificada",
+      "edad": 15,
+      "estado": "Vencedor",
+      "especialidad": "Combate cuerpo a cuerpo, uso de lanzas y manejo de espadas",
+      "descripcion": "Brutus fue el vencedor de los 46.º Juegos del Hambre por el Distrito 2. Reconocido por su fuerza, agresividad y experiencia como tributo profesional, regresó a la arena en el Vasallaje de los Veinticinco, donde fue uno de los competidores más letales.",
+      "imagen": "/assets/img/tributos/Brutus.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 88,
+        "temperaturaF": 81.8,
+        "presion": "88/70"
+      }
+    },
+
+    {
+      "id": "t-d11-reaper",
+      "nombre": "Reaper Ash",
+      "distrito": 11,
+      "edicion": 10,
+      "edad": 17,
+      "estado": "Caído",
+      "especialidad": "Uso de herramientas de labranza",
+      "descripcion": "Reaper Ash fue el tributo masculino del Distrito 11 en los Décimos Juegos del Hambre. Conocido por su gran tamaño, fuerza y sentido de justicia, desafió las reglas del Capitolio dentro de la arena y protegió el cuerpo de sus compañeros caídos como muestra de respeto.",
+      "imagen": "/assets/img/tributos/Reaper Ash.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 90,
+        "temperaturaF": 76.5,
+        "presion": "92/70"
+      }
+    },
+
+    {
+      "id": "t-d11-chaff",
+      "nombre": "Chaff",
+      "distrito": 11,
+      "edicion": 45,
+      "edad": 17,
+      "estado": "Vencedor",
+      "especialidad": "fuerza física, combate cuerpo a cuerpo y el uso de la lanza",
+      "descripcion": "Chaff fue el vencedor de los 45.º Juegos del Hambre por el Distrito 11. Reconocido por su fuerza y espíritu rebelde, perdió una mano durante los Juegos y volvió a la arena en el Vasallaje de los Veinticinco, donde luchó como aliado de Katniss y Peeta.",
+      "imagen": "/assets/img/tributos/chaff.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 97,
+        "temperaturaF": 77.3,
+        "presion": "117/70"
+      }
+    },
+
+    {
+      "id": "t-d7-treech",
+      "nombre": "Treech",
+      "distrito": 7,
+      "edicion": 10,
+      "edad": 16,
+      "estado": "Caído",
+      "especialidad": "Escalada",
+      "descripcion": "Treech fue el tributo masculino del Distrito 7 en los Décimos Juegos del Hambre. Conocido por su fuerza y resistencia, utilizó su habilidad con el hacha para sobrevivir en la arena y formó parte de una alianza con otros tributos antes de ser derrotado.",
+      "imagen": "/assets/img/tributos/Treech.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 100,
+        "temperaturaF": 90.7,
+        "presion": "126/70"
+      }
+    },
+
+    {
+      "id": "t-d6-titus",
+      "nombre": "Titus",
+      "distrito": 6,
+      "edicion": 73,
+      "edad": "No especificada",
+      "estado": "Caído",
+      "especialidad": "No especificada",
+      "descripcion": "Titus fue un tributo del Distrito 6 en unos Juegos del Hambre anteriores. Es recordado por su comportamiento salvaje dentro de la arena, donde se rumoreaba que llegó a consumir a otros tributos para sobrevivir, convirtiéndose en una de las figuras más perturbadoras de la historia de los Juegos.",
+      "imagen": "/assets/img/tributos/Titus Fenton.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 106,
+        "temperaturaF": 76.5,
+        "presion": "125/70"
+      }
+    },
+
+    {
+      "id": "t-d12-wyatt",
+      "nombre": "Wyatt Callow",
+      "distrito": 12,
+      "edicion": 50,
+      "edad": 18,
+      "estado": "Caído",
+      "especialidad": "analista y calculador de probabilidades",
+      "descripcion": "Wyatt Callow fue el tributo masculino del Distrito 12 en el Segundo Vasallaje de los Veinticinco (50.º Juegos del Hambre). Elegido junto a Haymitch Abernathy, formó parte de la dura realidad que enfrentaron los tributos del Distrito 12 durante esa edición especial de los Juegos.",
+      "imagen": "/assets/img/tributos/Wyatt Callow.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 100,
+        "temperaturaF": 78.2,
+        "presion": "129/70"
+      }
+    },
+
+    {
+      "id": "t-d12-louella",
+      "nombre": "Louella McCoy",
+      "distrito": 12,
+      "edicion": 50,
+      "edad": 13,
+      "estado": "Caído",
+      "especialidad": "No especificada",
+      "descripcion": "Louella McCoy fue la tributo femenina del Distrito 12 en el Segundo Vasallaje de los Veinticinco (50.º Juegos del Hambre). Su participación quedó marcada por una tragedia antes de la arena, mostrando la crueldad del Capitolio incluso antes del inicio de los Juegos.",
+      "imagen": "/assets/img/tributos/Louella McCoy.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 91,
+        "temperaturaF": 78.4,
+        "presion": "91/70"
+      }
+    },
+
+    {
+      "id": "t-d1-Silka",
+      "nombre": "Silka Sharp",
+      "distrito": 1,
+      "edicion": 50,
+      "edad": 18,
+      "estado": "Caído",
+      "especialidad": "Combate con hachas",
+      "descripcion": "Silka fue la tributo femenina del Distrito 1 en el Segundo Vasallaje de los Veinticinco (50.º Juegos del Hambre). Como representante de un distrito profesional, fue entrenada para competir y sobrevivir en la arena, formando parte de la generación de tributos que enfrentó el brutal aumento de víctimas impuesto por el Capitolio.",
+      "imagen": "/assets/img/tributos/Silka.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 100,
+        "temperaturaF": 90.4,
+        "presion": "99/70"
+      }
+    },
+
+    {
+      "id": "t-d4-Ampert",
+      "nombre": "Ampert Latier",
+      "distrito": 4,
+      "edicion": 50,
+      "edad": 12,
+      "estado": "Caído",
+      "especialidad": "Gran intelecto",
+      "descripcion": "Ampert fue la tributo femenina del Distrito 4 en el Segundo Vasallaje de los Veinticinco (50.º Juegos del Hambre). Como representante de un distrito conocido por sus habilidades acuáticas, participó en una de las ediciones más recordadas de los Juegos, donde los tributos enfrentaron una arena especialmente mortal.",
+      "imagen": "/assets/img/tributos/Ampert.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 104,
+        "temperaturaF": 84.9,
+        "presion": "106/70"
+      }
+    },
+
+    {
+      "id": "t-d2-Marcus",
+      "nombre": "Marcus",
+      "distrito": 2,
+      "edicion": 10,
+      "edad": 18,
+      "estado": "Caído",
+      "especialidad": "No especificada",
+      "descripcion": "Marcus fue el tributo masculino del Distrito 2 en los Décimos Juegos del Hambre. Conocido por su fortaleza física, intentó escapar antes del inicio de la competencia, pero fue capturado y utilizado por el Capitolio como un cruel ejemplo para intimidar al resto de los tributos.",
+      "imagen": "/assets/img/tributos/Marcus.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 105,
+        "temperaturaF": 94.1,
+        "presion": "92/70"
+      }
+    },
+
+    {
+      "id": "t-d12-Jessup",
+      "nombre": "Jessup Diggs",
+      "distrito": 12,
+      "edicion": 10,
+      "edad": 17,
+      "estado": "Caído",
+      "especialidad": "No especificada",
+      "descripcion": "Jessup Diggs fue el tributo masculino del Distrito 12 en los Décimos Juegos del Hambre. Leal y protector con Lucy Gray Baird, luchó con valentía a pesar de sufrir rabia tras ser atacado por un murciélago antes del inicio de la competencia.",
+      "imagen": "/assets/img/tributos/Jessup Diggs.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 91,
+        "temperaturaF": 91.5,
+        "presion": "118/70"
+      }
+    },
+
+    {
+      "id": "t-d1-Panache",
+      "nombre": "Panache Barker",
+      "distrito": 1,
+      "edicion": 50,
+      "edad": 18,
+      "estado": "Caído",
+      "especialidad": "Uso de la espada",
+      "descripcion": "Panache fue el tributo masculino del Distrito 1 en el Segundo Vasallaje de los Veinticinco (50.º Juegos del Hambre). Como tributo profesional, destacó por su confianza y habilidad en combate, siendo uno de los competidores más peligrosos de la arena durante esa edición de los Juegos.",
+      "imagen": "/assets/img/tributos/Panache.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 100,
+        "temperaturaF": 96.2,
+        "presion": "111/70"
+      }
+    },
+
+    {
+      "id": "t-d12-Lou Lou",
+      "nombre": "Lou Lou",
+      "distrito": 12,
+      "edicion": 50,
+      "edad": 12,
+      "estado": "Caído",
+      "especialidad": "No especificada",
+      "descripcion": "Lou Lou fue una niña del Distrito 12 utilizada por el Capitolio para reemplazar a Louella McCoy tras su muerte antes de los 50.º Juegos del Hambre",
+      "imagen": "/assets/img/tributos/Lou Lou.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 90,
+        "temperaturaF": 83.2,
+        "presion": "110/70"
+      }
+    },
+    
+    {
+      "id": "t-d4-finnick",
+      "nombre": "Finnick Odair",
+      "distrito": 4,
+      "edicion": 65,
+      "edad": 14,
+      "estado": "Vencedor",
+      "especialidad": "Manejo de tridente / natación",
+      "descripcion": "Uno de los vencedores más jóvenes registrados en el sistema. Su dominio del tridente, producto del entrenamiento pesquero del Distrito 4, definió su estrategia dentro de la arena.",
+      "imagen": "/assets/img/tributos/Finnick.webp",
+      "signosVitales": {
+        "ritmoCardiaco": 84,
+        "temperaturaF": 98.5,
+        "presion": "116/74"
+      }
+    }
+  ],
+  "boletines": [
+    {
+      "id": "b-001",
+      "nivel": "alerta",
+      "timestamp": "75:04:12:09",
+      "mensaje": "Cosecha del Distrito 12 programada. Verificar transmisión en vivo antes de las 08:00."
+    },
+    {
+      "id": "b-002",
+      "nivel": "advertencia",
+      "timestamp": "75:04:10:22",
+      "mensaje": "Fluctuación detectada en el campo de fuerza de la Arena Central. Equipo técnico notificado."
+    },
+    {
+      "id": "b-003",
+      "nivel": "info",
+      "timestamp": "75:04:09:15",
+      "mensaje": "Actualización de expedientes de vencedores completada sin incidentes."
+    },
+    {
+      "id": "b-004",
+      "nivel": "info",
+      "timestamp": "75:04:07:03",
+      "mensaje": "Mantenimiento programado en el sistema de monitoreo biométrico, sala de control principal."
+    }
+  ],
+"distritos": [
+    {
+      "id": 12,
+      "nombre": "Distrito 12",
+      "region": "Antigua Appalachia",
+      "especialidad": "Minería de carbón",
+      "icono": "mineria",
+      "historia": "El distrito más pobre y menos poblado de Panem, encargado de extraer el carbón que alimenta la industria energética del Capitolio. Vigilancia históricamente laxa antes del 74° Juego.",
+      "vencedoresHistoricos": ["Haymitch Abernathy", "Katniss Everdeen", "Peeta Mellark"]
+    },
+    {
+      "id": 2,
+      "nombre": "Distrito 2",
+      "region": "Antiguas Montañas Rocosas",
+      "especialidad": "Cantería, armamento y entrenamiento militar",
+      "icono": "militar",
+      "historia": "Sede del Centro de Adiestramiento profesional y aliado histórico del Capitolio. Sus tributos suelen presentarse como voluntarios entrenados desde la niñez.",
+      "vencedoresHistoricos": ["Cato", "Enobaria", "Brutus"]
+    },
+    {
+      "id": 11,
+      "nombre": "Distrito 11",
+      "region": "Antiguo sureste de EE. UU.",
+      "especialidad": "Agricultura",
+      "icono": "agricultura",
+      "historia": "El distrito más extenso de Panem, responsable de la producción agrícola que abastece al Capitolio. Sometido a una vigilancia particularmente estricta.",
+      "vencedoresHistoricos": ["Chaff", "Seeder"]
+    }
+  ]
+}
