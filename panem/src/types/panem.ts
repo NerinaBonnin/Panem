@@ -1,18 +1,16 @@
-export interface SignosVitales{
+export interface SignosVitales {
     ritmoCardiaco: number;
     temperaturaF: number;
     presion: string;
 }
 
-export type EstadoTributo = 'Vencedor' | 'Caído';
-
-export interface Tribute{
+export interface Tribute {
     id: string;
     nombre: string;
     distrito: number;
     edicion: number | string;
     edad: number | string;
-    estado: EstadoTributo | string;
+    estado: string;
     especialidad: string;
     descripcion: string;
     imagen: string;
@@ -28,21 +26,23 @@ export interface District {
     vencedoresHistoricos: string[];
 }
 
-export interface DashboardAlert {
-    id: string;
-    level: 'INFO' | 'WARN' | 'CRIT' | string;
-    message: string;
+export interface Boletin {
+    id?: string;
+    nivel?: string;
+    titulo?: string;
+    mensaje?: string;
 }
 
-export interface DashboardStats {
-    editionsCount: number;
-    activeDistricts: number;
-    quarterQuells: number;
-    alerts: DashboardAlert[];
+export interface MetaEstadisticas {
+    edicionesRegistradas: number;
+    distritosEnProduccion: number;
+    vasallajesRealizados: number;
+    ultimaActualizacion: string;
 }
 
 export interface PanemData {
-    dashboardStats: DashboardStats;
-    tributes: Tribute[];
-    districts: District[];
+    metaEstadisticas: MetaEstadisticas;
+    tributos: Tribute[];
+    boletines: Boletin[];
+    distritos: District[];
 }

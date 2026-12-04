@@ -1,0 +1,24 @@
+:root {
+    --bg-primary: #001D39;
+    --bg-glass: rgba(10, 65, 116, 0.45);
+    --border-glass: #0A4174;
+    --accent-glow: #7BBDE8;
+    --text-secondary: #BDD8E9;
+
+    --font-display: 'Orbitron', sans-serif;
+    --font-body: 'Rajdhani', sans-serif;
+    --font-mono: 'Share Tech Mono', monospace;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    min-height: 100vh;
+}
