@@ -1,20 +1,21 @@
 export interface SignosVitales {
-    ritmoCardiaco: number;
-    temperaturaF: number;
-    presion: string;
+    pulso?: string | number;
+    presion?: string;
+    oxigeno?: string | number;
+    temperatura?: string | number;
+    estadoSalud?: string;
 }
 
 export interface Tribute {
-    id: string;
+    id: string | number;
     nombre: string;
-    distrito: number;
+    distrito: number | string;
     edicion: number | string;
-    edad: number | string;
     estado: string;
-    especialidad: string;
-    descripcion: string;
-    imagen: string;
-    signosVitales: SignosVitales;
+    especialidad?: string;
+    descripcion?: string;
+    imagen?: string;
+    signosVitales?: SignosVitales;
 }
 
 export interface District {
