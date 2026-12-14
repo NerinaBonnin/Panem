@@ -628,31 +628,108 @@
   ],
 "distritos": [
     {
-      "id": 12,
-      "nombre": "Distrito 12",
-      "region": "Antigua Appalachia",
-      "especialidad": "Minería de carbón",
-      "icono": "mineria",
-      "historia": "El distrito más pobre y menos poblado de Panem, encargado de extraer el carbón que alimenta la industria energética del Capitolio. Vigilancia históricamente laxa antes del 74° Juego.",
-      "vencedoresHistoricos": ["Haymitch Abernathy", "Katniss Everdeen", "Peeta Mellark"]
+      "id": 1,
+      "nombre": "Distrito 1",
+      "region": "Noroeste de Panem",
+      "especialidad": "Fabricación de artículos de lujo",
+      "historia": "El Distrito 1 es uno de los distritos más ricos y privilegiados de Panem. Se especializa en la fabricación de artículos de lujo destinados al Capitolio, como joyas, perfumes y objetos decorativos. Sus habitantes disfrutan de un nivel de vida muy superior al de la mayoría de los demás distritos y mantienen una estrecha relación con el poder del Capitolio. Sus tributos suelen estar bien entrenados, ser fuertes y tener una gran preparación para los Juegos del Hambre. Es conocido por producir algunos de los llamados tributos profesionales, jóvenes que ven los Juegos como una oportunidad para alcanzar la gloria, el reconocimiento y la riqueza.",
+      "vencedoresHistoricos": ["Gloss", "Cashmere", "Augustus Braun"]
     },
     {
       "id": 2,
       "nombre": "Distrito 2",
-      "region": "Antiguas Montañas Rocosas",
-      "especialidad": "Cantería, armamento y entrenamiento militar",
-      "icono": "militar",
-      "historia": "Sede del Centro de Adiestramiento profesional y aliado histórico del Capitolio. Sus tributos suelen presentarse como voluntarios entrenados desde la niñez.",
-      "vencedoresHistoricos": ["Cato", "Enobaria", "Brutus"]
+      "region": "Sur de Panem",
+      "especialidad": "Albañilería y armamento",
+      "historia": "El Distrito 2 es uno de los distritos más poderosos y privilegiados de Panem, conocido por su estrecha relación con el Capitolio. Se especializa en la construcción, la albañilería y la producción de armamento, además de participar en la formación de agentes de seguridad y fuerzas militares. Sus habitantes suelen recibir mejores condiciones de vida que los de la mayoría de los distritos y mantienen una fuerte lealtad al Capitolio. Es uno de los principales lugares de entrenamiento de los tributos profesionales, jóvenes que se preparan desde pequeños para competir en los Juegos del Hambre. Sus tributos son reconocidos por su fuerza física, disciplina, habilidades de combate y mentalidad competitiva.",
+      "vencedoresHistoricos": ["Enobaria", "Brutus"]
+    },
+    {
+      "id": 3,
+      "nombre": "Distrito 3",
+      "region": "Medio Oeste de Panem",
+      "especialidad": "Tecnología y Electrónica",
+      "historia": "El Distrito 3 se especializa en la tecnología, la electrónica y la fabricación de dispositivos y componentes tecnológicos utilizados en todo Panem. Sus habitantes trabajan en fábricas y talleres relacionados con circuitos, maquinaria, sistemas eléctricos y equipos electrónicos. Aunque no cuenta con los privilegios de los distritos 1 y 2, su población se caracteriza por tener grandes conocimientos técnicos, ingenio y habilidades para resolver problemas. Sus tributos suelen destacarse por su inteligencia, creatividad y capacidad para utilizar la tecnología a su favor, convirtiendo objetos aparentemente simples en herramientas estratégicas para sobrevivir en los Juegos del Hambre.",
+      "vencedoresHistoricos": ["Beete Latier", "Wiress"]
+    },
+    {
+      "id": 4,
+      "nombre": "Distrito 4",
+      "region": "Costa oeste de Panem",
+      "especialidad": "La Pesca y la recolección de Mariscos",
+      "historia": "El Distrito 4 se especializa en la pesca y la producción de alimentos provenientes del mar. Al estar ubicado en una zona costera, sus habitantes tienen una estrecha relación con el océano y desarrollan habilidades relacionadas con la navegación, la natación y la captura de peces y otros recursos marinos. Es considerado uno de los distritos más prósperos de Panem y, al igual que los distritos 1 y 2, suele producir tributos profesionales. Sus habitantes crecen familiarizados con el agua, lo que les proporciona ventajas físicas y estratégicas en los Juegos del Hambre. Sus tributos suelen destacarse por su agilidad, resistencia, fuerza y habilidad para utilizar herramientas de pesca como armas.",
+      "vencedoresHistoricos": ["Mags Flanagan", "Annie Cresta", "Finnick Odair"]
+    },
+    {
+      "id": 5,
+      "nombre": "Distrito 5",
+      "region": "Suroeste de Panem",
+      "especialidad": "Energía y Electricidad",
+      "historia": "El Distrito 5 se especializa en la producción y distribución de energía para todo Panem. Sus habitantes trabajan en centrales eléctricas y otras instalaciones encargadas de generar electricidad y mantener el funcionamiento energético del país. Aunque no disfruta de los privilegios de los distritos más ricos, su actividad es fundamental para el funcionamiento del Capitolio y del resto de los distritos. Sus habitantes suelen desarrollar conocimientos técnicos relacionados con la electricidad, la ingeniería y el mantenimiento de maquinaria. Sus tributos pueden destacarse por su inteligencia, ingenio y capacidad para aprovechar los recursos disponibles, utilizando la estrategia como una herramienta para sobrevivir en los Juegos del Hambre.",
+      "vencedoresHistoricos": ["Porter Tripp"]
+    },
+    {
+      "id": 6,
+      "nombre": "Distrito 6",
+      "region": "Centro-Norte de Panem",
+      "especialidad": "transporte",
+      "historia": "El Distrito 6 se especializa en la producción y el mantenimiento de medios de transporte, como trenes, vehículos y otros sistemas utilizados para trasladar personas y mercancías por todo Panem. Sus habitantes trabajan en fábricas e instalaciones industriales relacionadas con la construcción y reparación de maquinaria y vehículos. Es un distrito marcado por las duras condiciones de vida, la pobreza y los problemas de adicción a los medicamentos, una realidad que afecta a buena parte de su población. Sus tributos no suelen ser reconocidos por sus habilidades de combate, pero pueden destacarse por su capacidad de adaptación, resistencia e ingenio para sobrevivir en situaciones extremas.",
+      "vencedoresHistoricos": ["No encontrados"]
+    },
+    {
+      "id": 7,
+      "nombre": "Distrito 7",
+      "region": "Noroeste de Panem",
+      "especialidad": "Producción de madera y silvicultura",
+      "historia": "El Distrito 7 se especializa en la explotación forestal y la producción de madera y papel. Sus habitantes trabajan principalmente en bosques, aserraderos y fábricas, donde se encargan de talar árboles, procesar madera y fabricar distintos productos derivados. Es un distrito rodeado de extensas zonas boscosas, por lo que sus habitantes crecen familiarizados con las herramientas de trabajo, especialmente las hachas y las sierras. Sus tributos suelen tener habilidades relacionadas con la fuerza física, la resistencia y el manejo de herramientas de corte, lo que puede convertirlos en adversarios peligrosos durante los Juegos del Hambre.",
+      "vencedoresHistoricos": ["Johanna Mason"]
+    },
+    {
+      "id": 8,
+      "nombre": "Distrito 8",
+      "region": "Centro-Oriental de Panem",
+      "especialidad": "Industria Textil",
+      "historia": "El Distrito 8 se especializa en la producción textil y la fabricación de prendas de vestir para todo Panem, incluyendo los uniformes utilizados por las fuerzas del Capitolio. Sus habitantes trabajan principalmente en fábricas textiles, donde se encargan de confeccionar telas, ropa y otros productos relacionados con la industria de la vestimenta. Es uno de los distritos más industrializados y con condiciones laborales difíciles, caracterizado por la pobreza, el trabajo agotador y la explotación de sus habitantes. A pesar de las duras circunstancias, su población se distingue por su capacidad de organización y resistencia. Sus tributos pueden aprovechar su ingenio, creatividad y habilidad para adaptarse a diferentes situaciones durante los Juegos del Hambre.",
+      "vencedoresHistoricos": ["No encontrados"]
+    },
+    {
+      "id": 9,
+      "nombre": "Distrito 9",
+      "region": "Central de Panem",
+      "especialidad": "Producción de Granos y Cereales",
+      "historia": "El Distrito 9 se especializa en la producción y procesamiento de cereales y granos, como trigo, maíz y otros cultivos que abastecen a todo Panem. Sus habitantes trabajan principalmente en extensos campos agrícolas, molinos y plantas de procesamiento, donde se encargan de cultivar, cosechar y almacenar alimentos. Es uno de los distritos menos desarrollados y conocidos de Panem, con una población que vive bajo condiciones de pobreza y una fuerte explotación laboral. A pesar de que su trabajo resulta fundamental para alimentar al país, sus habitantes reciben pocos beneficios de su producción. Sus tributos no suelen destacarse por habilidades de combate, pero pueden desarrollar resistencia física, fortaleza y capacidad de adaptación gracias al duro trabajo agrícola.",
+      "vencedoresHistoricos": ["No encontrados"]
+    },
+    {
+      "id": 10,
+      "nombre": "Distrito 10",
+      "region": "Extremo Sur de Panem",
+      "especialidad": "Ganadería",
+      "historia": "El Distrito 10 se especializa en la cría de animales y la producción de carne para abastecer a todo Panem. Sus habitantes trabajan principalmente en ranchos, granjas y mataderos, donde se encargan de criar, alimentar y sacrificar ganado, como vacas, cerdos y otros animales de consumo. Es un distrito de carácter rural, con extensas zonas de pastoreo y condiciones de vida difíciles, marcadas por la pobreza y el trabajo físico agotador. Sus habitantes suelen desarrollar fuerza, resistencia y conocimientos relacionados con el manejo de animales. Sus tributos pueden aprovechar su fortaleza física, su capacidad de adaptación y su experiencia en entornos rurales para enfrentarse a los desafíos de los Juegos del Hambre.",
+      "vencedoresHistoricos": ["No encontrados"]
     },
     {
       "id": 11,
       "nombre": "Distrito 11",
-      "region": "Antiguo sureste de EE. UU.",
+      "region": "Extremo Sureste de Panem",
       "especialidad": "Agricultura",
-      "icono": "agricultura",
-      "historia": "El distrito más extenso de Panem, responsable de la producción agrícola que abastece al Capitolio. Sometido a una vigilancia particularmente estricta.",
-      "vencedoresHistoricos": ["Chaff", "Seeder"]
+      "historia": "El Distrito 11 se especializa en la producción agrícola y el cultivo de frutas, verduras y otros alimentos que abastecen a todo Panem. Sus habitantes trabajan principalmente en enormes plantaciones, huertos y campos de cultivo, donde se encargan de sembrar, cosechar y recolectar los productos agrícolas. Es uno de los distritos más pobres y estrictamente controlados por el Capitolio, a pesar de ser fundamental para la alimentación del país. Sus habitantes viven bajo condiciones de explotación, con jornadas laborales agotadoras, escasez de alimentos y severos castigos ante cualquier infracción. Sus tributos suelen desarrollar resistencia física, agilidad y conocimientos sobre la naturaleza, las plantas y los recursos del entorno, habilidades que pueden resultar fundamentales para sobrevivir en los Juegos del Hambre.",
+      "vencedoresHistoricos": ["No encontrados"]
+    },
+    {
+      "id": 12,
+      "nombre": "Distrito 12",
+      "region": "Centro-Este de Panem",
+      "especialidad": "Minería de carbón",
+      "historia": "El Distrito 12 se especializa en la extracción de carbón, una actividad fundamental para abastecer de combustible a Panem. Sus habitantes trabajan principalmente en minas subterráneas, donde realizan jornadas agotadoras en condiciones peligrosas y con escasas medidas de seguridad. Es uno de los distritos más pobres y olvidados por el Capitolio, caracterizado por la escasez de alimentos, la precariedad y las difíciles condiciones de vida. Su población se encuentra fuertemente marcada por la desigualdad y la explotación laboral. A pesar de las dificultades, sus habitantes desarrollan habilidades de supervivencia, resistencia y adaptación. Algunos también poseen conocimientos de caza, recolección y uso del arco, habilidades que pueden convertirse en grandes ventajas durante los Juegos del Hambre",
+      "vencedoresHistoricos": ["Haymitch Abernathy", "Katniss Everdeen", "Peeta Mellark", "Lucy Gray"]
+    },
+    {
+      "id": 13,
+      "nombre": "Distrito 13",
+      "region": "Extremo Noreste de Panem",
+      "especialidad": "Tecnología Nuclear y Minería de Grafito",
+      "historia": "El Distrito 13 se especializaba originalmente en la producción de energía nuclear y el desarrollo de tecnología militar, incluyendo armamento y sistemas de defensa. Aunque oficialmente se creía destruido después de la rebelión que dio origen a los Juegos del Hambre, en realidad sobrevivió de manera clandestina e independiente del Capitolio. Sus habitantes viven bajo un estricto sistema de organización, con horarios, tareas asignadas y normas que regulan prácticamente todos los aspectos de su vida cotidiana. A diferencia de los demás distritos, cuenta con una importante infraestructura subterránea, recursos militares y una fuerza organizada. Su población se caracteriza por la disciplina, la preparación estratégica y el entrenamiento militar. Durante la Segunda Rebelión, el Distrito 13 se convierte en el principal centro de resistencia contra el Capitolio.",
+      "vencedoresHistoricos": ["No encontrados"]
     }
   ]
 }

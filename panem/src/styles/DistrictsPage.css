@@ -1,0 +1,417 @@
+.districts-page {
+    padding-top: 1rem;
+    padding-bottom: 5.5rem;
+}
+
+/* Margen lateral extra dentro del container en esta vista */
+.districts-page .container {
+    padding-left: clamp(1.25rem, 3.5vw, 2.75rem);
+    padding-right: clamp(1.25rem, 3.5vw, 2.75rem);
+}
+
+/* Más separación entre el encabezado, las pestañas y el dossier */
+.districts-page .page-heading {
+    margin-bottom: 2.25rem;
+}
+
+.districts-selector-section {
+    margin-top: 0.5rem;
+    margin-bottom: 2.75rem;
+}
+
+.districts-selector {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 0.9rem;
+}
+
+.district-tab {
+    width: 100%;
+    justify-content: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.75rem 1.05rem;
+    border: 1px solid rgba(123, 189, 232, 0.28);
+    background: rgba(6, 26, 46, 0.78);
+    color: var(--text-primary, #e8f4fc);
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+    transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.district-tab span {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.86rem;
+    color: #7bbde8;
+}
+
+.district-tab small {
+    font-size: 0.98rem;
+}
+
+.district-tab:hover {
+    transform: translateY(-2px);
+    border-color: rgba(123, 189, 232, 0.7);
+}
+
+.district-tab--active {
+    background: rgba(123, 189, 232, 0.18);
+    border-color: #7bbde8;
+    box-shadow: 0 0 20px rgba(123, 189, 232, 0.22);
+}
+
+/* Separación generosa entre cada bloque del dossier */
+.dossier-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.dossier-code {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.84rem;
+    letter-spacing: 0.08em;
+    color: #7bbde8;
+    text-transform: uppercase;
+}
+
+/* Encabezado tipo placa HUD */
+.dossier-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.85rem 2.2rem;
+    border: 1px solid rgba(123, 189, 232, 0.34);
+    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+}
+
+.dossier-header__main h2 {
+    margin: 0.45rem 0 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    letter-spacing: 0.03em;
+}
+
+.dossier-header__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+}
+
+.dossier-tag {
+    padding: 0.55rem 1.05rem;
+    border: 1px solid rgba(123, 189, 232, 0.5);
+    background: rgba(123, 189, 232, 0.12);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    color: #d9f0ff;
+    clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+}
+
+.dossier-tag--muted {
+    background: rgba(4, 18, 33, 0.75);
+    border-color: rgba(123, 189, 232, 0.25);
+    color: #9ecae8;
+}
+
+/* Grilla principal: más separación entre columnas */
+.dossier-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(320px, 1fr);
+    gap: 2.25rem;
+    align-items: start;
+}
+
+/* Panel de galería con flechas a los costados */
+.dossier-gallery-panel {
+    padding: 1.75rem 1.85rem;
+    border: 1px solid rgba(123, 189, 232, 0.34);
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+    clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
+}
+
+.dossier-gallery__topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid rgba(123, 189, 232, 0.2);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.82rem;
+    color: #8ec8ef;
+}
+
+.dossier-gallery__viewport {
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr) 46px;
+    align-items: center;
+    gap: 1rem;
+}
+
+.dossier-gallery__canvas {
+    position: relative;
+    border: 1px solid rgba(123, 189, 232, 0.35);
+    background: rgba(3, 15, 28, 0.92);
+    overflow: hidden;
+    min-height: 310px;
+}
+
+.dossier-gallery__img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+.dossier-gallery__fallback {
+    height: 340px;
+    padding: 2rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.8rem;
+    background:
+        linear-gradient(rgba(123, 189, 232, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(123, 189, 232, 0.06) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.dossier-gallery__fallback h3 {
+    margin: 0.15rem 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.3rem;
+}
+
+.dossier-gallery__fallback p {
+    margin: 0;
+    max-width: 44ch;
+    font-size: 1rem;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.dossier-gallery__fallback small {
+    margin-top: 0.25rem;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.78rem;
+    color: #8ec8ef;
+}
+
+.dossier-arrow {
+    width: 46px;
+    height: 56px;
+    border: 1px solid rgba(123, 189, 232, 0.45);
+    background: rgba(6, 28, 48, 0.85);
+    color: #7bbde8;
+    font-size: 1.85rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+    transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.dossier-arrow:hover {
+    transform: scale(1.05);
+    background: rgba(123, 189, 232, 0.2);
+    border-color: #7bbde8;
+}
+
+.dossier-gallery__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding-top: 0.5rem;
+}
+
+.dossier-gallery__caption {
+    margin: 0;
+    text-align: left;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.02rem;
+    line-height: 1.45;
+    color: #dceefa;
+}
+
+.dossier-dots {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex-shrink: 0;
+}
+
+.dossier-dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: 1px solid rgba(123, 189, 232, 0.65);
+    background: transparent;
+    cursor: pointer;
+    transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.dossier-dot--active {
+    width: 24px;
+    background: #7bbde8;
+}
+
+/* Columna lateral separada con aire */
+.dossier-side-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.dossier-box {
+    padding: 1.75rem 1.9rem;
+    border: 1px solid rgba(123, 189, 232, 0.3);
+    text-align: left;
+    clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+
+.dossier-box h3 {
+    margin: 0 0 1.1rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid rgba(123, 189, 232, 0.18);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    color: #7bbde8;
+}
+
+.dossier-story {
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.75;
+}
+
+.dossier-victors {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.dossier-victor-item {
+    padding: 0.7rem 1rem;
+    border-left: 3px solid #7bbde8;
+    background: rgba(123, 189, 232, 0.08);
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1.04rem;
+}
+
+.dossier-empty {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    opacity: 0.82;
+}
+
+/* Panel inferior de tributos */
+.dossier-tributes-panel {
+    padding: 1.85rem 2.1rem;
+    border: 1px solid rgba(123, 189, 232, 0.3);
+    text-align: left;
+    clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+}
+
+.dossier-tributes-panel__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    margin-bottom: 1.4rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid rgba(123, 189, 232, 0.18);
+}
+
+.dossier-tributes-panel__head h3 {
+    margin: 0;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.92rem;
+    letter-spacing: 0.08em;
+    color: #7bbde8;
+}
+
+.dossier-tributes-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1.15rem;
+}
+
+.dossier-tribute-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 1.05rem 1.2rem;
+    border: 1px solid rgba(123, 189, 232, 0.22);
+    background: rgba(4, 19, 35, 0.72);
+}
+
+.dossier-tribute-card strong {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.08rem;
+}
+
+.dossier-tribute-card span {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.82rem;
+    opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+    .dossier-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .dossier-header,
+    .dossier-gallery-panel,
+    .dossier-box,
+    .dossier-tributes-panel {
+        padding: 1.35rem;
+    }
+
+    .dossier-gallery__viewport {
+        grid-template-columns: 38px minmax(0, 1fr) 38px;
+        gap: 0.65rem;
+    }
+
+    .dossier-arrow {
+        width: 38px;
+        height: 48px;
+        font-size: 1.55rem;
+    }
+
+    .dossier-gallery__img,
+    .dossier-gallery__fallback {
+        height: 240px;
+    }
+
+    .dossier-gallery__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
